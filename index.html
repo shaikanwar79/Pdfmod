@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PDF Mod</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>PDF Mod</h1>
+  <p>Professional PDF Tools</p>
+</header>
+
+<div class="container">
+  <div class="tool-card">
+    <h2>Merge PDFs</h2>
+    <form method="post" action="/merge" enctype="multipart/form-data">
+      <input type="file" name="pdfs" multiple required>
+      <button>Merge</button>
+    </form>
+  </div>
+
+  <div class="tool-card">
+    <h2>AI PDF Summary</h2>
+    <form method="post" action="/ai" enctype="multipart/form-data">
+      <input type="file" name="pdf" required>
+      <button>Summarize</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
